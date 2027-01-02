@@ -1,13 +1,13 @@
 {
   "repository": "Firstp1ck/captureage-bin",
-  "checked_at": "2027-01-01T13:12:03Z",
+  "checked_at": "2027-01-02T10:21:21Z",
   "status": "healthy",
   "stale_after_hours": 48,
   "workflow_state": "active",
-  "last_successful_upstream_check": "2027-01-01T11:01:31Z",
-  "upstream_check_run_url": "https://github.com/Firstp1ck/captureage-bin/actions/runs/53129096114",
-  "latest_completed_run_url": "https://github.com/Firstp1ck/captureage-bin/actions/runs/53129096114",
-  "last_successful_publish": "2027-01-01T11:02:27Z",
-  "last_successful_publish_run_url": "https://github.com/Firstp1ck/captureage-bin/actions/runs/53129096114",
+  "last_successful_upstream_check": "2027-01-02T10:20:11Z",
+  "upstream_check_run_url": "https://github.com/Firstp1ck/captureage-bin/actions/runs/53283823255",
+  "latest_completed_run_url": "https://github.com/Firstp1ck/captureage-bin/actions/runs/53283823255",
+  "last_successful_publish": "2027-01-02T10:21:15Z",
+  "last_successful_publish_run_url": "https://github.com/Firstp1ck/captureage-bin/actions/runs/53283823255",
   "reasons": []
 }
